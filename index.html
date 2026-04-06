@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Stony Services builds simple, reliable iOS applications." />
+  <title>Stony Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">Stony Services</div>
+      <a href="#apps" class="nav-link">Applications</a>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">iOS Developer</p>
+      <h1>Simple apps that solve real, everyday problems.</h1>
+      <p class="intro">
+        Stony Services is an independent iOS studio focused on practical mobile tools,
+        clean user experiences, and reliable performance.
+      </p>
+    </section>
+  </header>
+
+  <main>
+    <section id="apps" class="section">
+      <h2>Suite of Applications</h2>
+      <p class="section-copy">
+        My applications are designed to be lightweight, easy to use, and helpful from the first launch.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Daily Utility Apps</h3>
+          <p>
+            Fast, focused tools that help users stay productive through simple workflows,
+            reminders, and streamlined task management.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Service-Focused Apps</h3>
+          <p>
+            Applications built around convenience and on-demand support, helping users connect
+            with trusted services quickly.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Quality-Driven Releases</h3>
+          <p>
+            Every app is maintained with regular updates, bug fixes, and feature improvements
+            to keep the experience stable and current.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <h2>About Stony Services</h2>
+      <p>
+        Stony Services is dedicated to building useful iOS products with a simple promise:
+        make mobile software clear, dependable, and genuinely valuable for users.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Stony Services. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
